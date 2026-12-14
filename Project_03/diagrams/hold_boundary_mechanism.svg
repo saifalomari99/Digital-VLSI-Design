@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Why the TGFF_CG boundary follows the falling clock edge</title><desc>Nominal stimulus edges around the second clock pulse; output logic levels follow the simulated outcome.</desc>
+<rect x="1" y="1" width="918" height="398" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="32" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">Why the TGFF_CG boundary follows the falling clock edge</text>
+<text x="235" y="68" fill="#eb6834" font-size="15" text-anchor="middle" font-weight="bold">Δt = 90 ps: Q goes high</text>
+<rect x="278.75" y="92" width="35.0" height="170" rx="0" fill="#eb6834" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<polyline points="95.0,142 112.5,142 130.0,108 305.0,108 322.5,142 427.5,142" fill="none" stroke="#1a1a1a" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="87.0" y="131" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">CLK</text>
+<polyline points="95.0,202 270.0,202 287.5,168 375.0,168 392.5,202 427.5,202" fill="none" stroke="#1a1a1a" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="87.0" y="191" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">D</text>
+<polyline points="278.75,92 278.75,262" fill="none" stroke="#55534e" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="313.75,92 313.75,262" fill="none" stroke="#55534e" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="296.25" y="280" fill="#1a1a1a" font-size="13.5" text-anchor="middle" font-weight="bold">20 ps overlap</text>
+<text x="274.75" y="232" fill="#55534e" font-size="12.5" text-anchor="end">395 ps</text>
+<text x="318.75" y="232" fill="#55534e" font-size="12.5" text-anchor="start">415 ps</text>
+<text x="235" y="308" fill="#55534e" font-size="13" text-anchor="middle">Gated clock event strong enough to write the latch</text>
+<text x="685" y="68" fill="#2a78d6" font-size="15" text-anchor="middle" font-weight="bold">Δt = 91 ps: Q stays low</text>
+<rect x="730.5" y="92" width="33.25" height="170" rx="0" fill="#2a78d6" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<polyline points="545.0,142 562.5,142 580.0,108 755.0,108 772.5,142 877.5,142" fill="none" stroke="#1a1a1a" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="537.0" y="131" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">CLK</text>
+<polyline points="545.0,202 721.8,202 739.2,168 826.8,168 844.2,202 877.5,202" fill="none" stroke="#1a1a1a" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="537.0" y="191" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">D</text>
+<polyline points="730.5,92 730.5,262" fill="none" stroke="#55534e" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="763.75,92 763.75,262" fill="none" stroke="#55534e" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="747.125" y="280" fill="#1a1a1a" font-size="13.5" text-anchor="middle" font-weight="bold">19 ps overlap</text>
+<text x="726.5" y="232" fill="#55534e" font-size="12.5" text-anchor="end">396 ps</text>
+<text x="768.75" y="232" fill="#55534e" font-size="12.5" text-anchor="start">415 ps</text>
+<text x="685" y="308" fill="#55534e" font-size="13" text-anchor="middle">Gated clock event too short to write the latch</text>
+<polyline points="460,56 460,322" fill="none" stroke="#d7d5ce" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="460" y="350" fill="#1a1a1a" font-size="13.5" text-anchor="middle">While CLK is high, any change that makes D differ from Q can launch a new CLK_G edge.</text>
+<text x="460" y="376" fill="#55534e" font-size="12.5" text-anchor="middle">Edges are 50% crossings of the nominal stimulus. Outcomes are simulated; the mechanism is inferred from the schematic.</text>
+</svg>

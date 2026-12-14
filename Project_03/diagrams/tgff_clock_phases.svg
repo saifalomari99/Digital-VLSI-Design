@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>TGFF operation in each clock phase</title><desc>Conceptual conduction state of the master and slave latches.</desc>
+<rect x="1" y="1" width="918" height="468" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="32" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">TGFF operation in each clock phase</text>
+<text x="34" y="72" fill="#1a1a1a" font-size="15" text-anchor="start" font-weight="bold">CLK = 0: master tracks D, slave holds the previous Q</text>
+<text x="34" y="120" fill="#1a1a1a" font-size="14" text-anchor="start" font-weight="bold">D</text>
+<polyline points="30,128 80,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M80 111L114 128L80 145Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="119" cy="128" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="92" y="133" fill="#55534e" font-size="12" text-anchor="middle">I0</text>
+<polyline points="124,128 190,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="190" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="234" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="190,128 234,128" fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round"/>
+<text x="212" y="98" fill="#2a78d6" font-size="12.5" text-anchor="middle" font-weight="bold">I1 on</text>
+<polyline points="234,128 300,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M300 111L334 128L300 145Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="339" cy="128" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="312" y="133" fill="#55534e" font-size="12" text-anchor="middle">I2</text>
+<polyline points="344,128 430,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="430" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="474" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="430,128 468,108" fill="none" stroke="#55534e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="452" y="98" fill="#55534e" font-size="12.5" text-anchor="middle">I4 off</text>
+<polyline points="474,128 540,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M540 111L574 128L540 145Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="579" cy="128" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="552" y="133" fill="#55534e" font-size="12" text-anchor="middle">I5</text>
+<polyline points="584,128 670,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M670 111L704 128L670 145Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="709" cy="128" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="682" y="133" fill="#55534e" font-size="12" text-anchor="middle">I6</text>
+<polyline points="714,128 770,128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="778" y="133" fill="#1a1a1a" font-size="14" text-anchor="start" font-weight="bold">Q</text>
+<circle cx="266" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="380" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="380,128 380,178 345,178" fill="none" stroke="#a9a79f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="266,128 266,178 301,178" fill="none" stroke="#a9a79f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M345 161L311 178L345 195Z" fill="#ffffff" stroke="#a9a79f" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="306" cy="178" r="4" fill="#ffffff" stroke="#a9a79f" stroke-width="2"/>
+<text x="334" y="183" fill="#55534e" font-size="12" text-anchor="middle">I3</text>
+<text x="323" y="211" fill="#55534e" font-size="12.5" text-anchor="middle">feedback off</text>
+<circle cx="506" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="620" cy="128" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="620,128 620,178 585,178" fill="none" stroke="#eb6834" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="506,128 506,178 541,178" fill="none" stroke="#eb6834" stroke-width="3" stroke-linejoin="round"/>
+<path d="M585 161L551 178L585 195Z" fill="#ffffff" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="546" cy="178" r="4" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<text x="574" y="183" fill="#55534e" font-size="12" text-anchor="middle">I9</text>
+<text x="563" y="211" fill="#eb6834" font-size="12.5" text-anchor="middle" font-weight="bold">feedback on: holding</text>
+<polyline points="30,245 890,245" fill="none" stroke="#d7d5ce" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="34" y="272" fill="#1a1a1a" font-size="15" text-anchor="start" font-weight="bold">CLK = 1: master holds the sampled value, slave drives Q</text>
+<text x="34" y="320" fill="#1a1a1a" font-size="14" text-anchor="start" font-weight="bold">D</text>
+<polyline points="30,328 80,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M80 311L114 328L80 345Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="119" cy="328" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="92" y="333" fill="#55534e" font-size="12" text-anchor="middle">I0</text>
+<polyline points="124,328 190,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="190" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="234" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="190,328 228,308" fill="none" stroke="#55534e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="212" y="298" fill="#55534e" font-size="12.5" text-anchor="middle">I1 off</text>
+<polyline points="234,328 300,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M300 311L334 328L300 345Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="339" cy="328" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="312" y="333" fill="#55534e" font-size="12" text-anchor="middle">I2</text>
+<polyline points="344,328 430,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="430" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="474" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="430,328 474,328" fill="none" stroke="#eb6834" stroke-width="4" stroke-linejoin="round"/>
+<text x="452" y="298" fill="#eb6834" font-size="12.5" text-anchor="middle" font-weight="bold">I4 on</text>
+<polyline points="474,328 540,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M540 311L574 328L540 345Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="579" cy="328" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="552" y="333" fill="#55534e" font-size="12" text-anchor="middle">I5</text>
+<polyline points="584,328 670,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M670 311L704 328L670 345Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="709" cy="328" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="682" y="333" fill="#55534e" font-size="12" text-anchor="middle">I6</text>
+<polyline points="714,328 770,328" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="778" y="333" fill="#1a1a1a" font-size="14" text-anchor="start" font-weight="bold">Q</text>
+<circle cx="266" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="380" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="380,328 380,378 345,378" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="266,328 266,378 301,378" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round"/>
+<path d="M345 361L311 378L345 395Z" fill="#ffffff" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="306" cy="378" r="4" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="334" y="383" fill="#55534e" font-size="12" text-anchor="middle">I3</text>
+<text x="323" y="411" fill="#2a78d6" font-size="12.5" text-anchor="middle" font-weight="bold">feedback on: holding</text>
+<circle cx="506" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="620" cy="328" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="620,328 620,378 585,378" fill="none" stroke="#a9a79f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="506,328 506,378 541,378" fill="none" stroke="#a9a79f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M585 361L551 378L585 395Z" fill="#ffffff" stroke="#a9a79f" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="546" cy="378" r="4" fill="#ffffff" stroke="#a9a79f" stroke-width="2"/>
+<text x="574" y="383" fill="#55534e" font-size="12" text-anchor="middle">I9</text>
+<text x="563" y="411" fill="#55534e" font-size="12.5" text-anchor="middle">feedback off</text>
+<text x="460" y="450" fill="#55534e" font-size="12.5" text-anchor="middle">Conceptual illustration. Transmission gates are drawn as switches.</text>
+</svg>

@@ -16,6 +16,8 @@ Each project directory contains its own detailed README with the design setup, s
 - Propagation delay and timing optimization
 - Capacitive loading
 - Ring oscillator design
+- Flip-flop design and data-driven clock gating
+- Hold-time characterization and average power measurement
 - Physical layout, DRC, and LVS
 - Circuit performance analysis
 
@@ -70,6 +72,25 @@ Transistor-level design of a static CMOS cell set at a 1.8 V supply, from invert
 
 Layout versus schematic comparison did not pass because no schematic devices reached the comparison, and the multiplexer layout was not completed; the project README documents both.
 
+### [Project 03: Transmission-Gate Flip-Flop Design with Data-Driven Clock Gating in ASAP7](Project_03/README.md)
+
+Transistor-level design of a conventional transmission-gate flip-flop (TGFF) and a clock-gated version (TGFF_CG) in ASAP7 FinFET technology at 0.7 V and 5 GHz. In this project I:
+
+- Built a 28-transistor master-slave flip-flop from inverters, tri-state inverters, and transmission gates
+- Traced a non-toggling first version to incorrect clock phases by probing internal nodes, then corrected it
+- Added XOR2 and AND2 gating logic that passes a clock pulse only when the input differs from the stored output
+- Located the hold-time boundary with a post-edge data pulse swept in 10 ps and 1 ps steps
+- Measured supply and clock source energy over ten clock cycles
+
+**Main result.** Under the same clock, loads, and slowly changing input:
+
+| Design | Transistors | Average power | Post-edge data change |
+|---|---|---|---|
+| TGFF | 28 | 3.053 µW | Safe at every tested delay from 0 to 100 ps |
+| TGFF_CG | 50 | 2.326 µW (23.8% lower) | Fails up to 90 ps, safe from 91 ps |
+
+The work is schematic-level, with no layout or parasitic extraction; the project README explains why the power saving weakens the hold behavior.
+
 ## Project Screenshots
 
 ![Family of DC voltage transfer curves for PMOS fin counts of 1 through 6](Project_01/images/dc-analysis/DC_Simulation.png)
@@ -91,3 +112,11 @@ Layout versus schematic comparison did not pass because no schematic devices rea
 ![Final DRC-clean inverter layout with VDD and GND rails and a tapped N-well](Project_02/images/physical-verification/inverter_layout_final.png)
 
 *Project 02: final inverter layout in SkyWater 130 nm after six design rule checking runs.*
+
+![Corrected transmission-gate flip-flop schematic with master and slave latches](Project_03/images/tgff-design/tgff_schematic_corrected.png)
+
+*Project 03: corrected transmission-gate flip-flop schematic in ASAP7, built from inverter, tri-state inverter, and transmission gate cells.*
+
+![Internal gated clock with one pulse for each change of the data input](Project_03/images/clock-gated-design/tgff_cg_transient_clk_g.png)
+
+*Project 03: internal gated clock of the clock-gated flip-flop. Only four of eight external clock pulses reach the storage element, one per data change.*

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Post-edge pulse test outcome versus D delay</title><desc>Simulated pass and fail outcomes from the coarse and refined sweeps.</desc>
+<rect x="1" y="1" width="918" height="288" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="32" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">Post-edge pulse test outcome versus D delay</text>
+<polyline points="170.0,70 170.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="170.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<polyline points="236.0,70 236.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="236.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">10</text>
+<polyline points="302.0,70 302.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="302.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">20</text>
+<polyline points="368.0,70 368.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="368.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">30</text>
+<polyline points="434.0,70 434.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="434.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">40</text>
+<polyline points="500.0,70 500.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="500.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">50</text>
+<polyline points="566.0,70 566.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="566.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">60</text>
+<polyline points="632.0,70 632.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="632.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">70</text>
+<polyline points="698.0,70 698.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="698.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">80</text>
+<polyline points="764.0,70 764.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="764.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">90</text>
+<polyline points="830.0,70 830.0,200" fill="none" stroke="#d7d5ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="830.0" y="220" fill="#55534e" font-size="13" text-anchor="middle">100</text>
+<text x="150" y="105" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">TGFF</text>
+<text x="150" y="165" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">TGFF_CG</text>
+<circle cx="170.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="236.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="302.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="368.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="434.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="500.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="566.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="632.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="698.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="764.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="830.0" cy="100" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="170.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="236.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="302.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="368.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="434.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="500.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="566.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="632.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="698.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="764.0" cy="160" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="830.0" cy="160" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<polyline points="767.3,138 767.3,149" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="767.3" y="133" fill="#1a1a1a" font-size="13" text-anchor="middle" font-weight="bold">boundary: 90 to 91 ps</text>
+<text x="500.0" y="242" fill="#55534e" font-size="13" text-anchor="middle">Delay of the D rising edge after the CLK rising edge, Δt (ps)</text>
+<circle cx="300" cy="266" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="314" y="271" fill="#1a1a1a" font-size="13" text-anchor="start">Q crosses 0.35 V (failure)</text>
+<circle cx="530" cy="266" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="544" y="271" fill="#1a1a1a" font-size="13" text-anchor="start">Q stays low (safe)</text>
+</svg>

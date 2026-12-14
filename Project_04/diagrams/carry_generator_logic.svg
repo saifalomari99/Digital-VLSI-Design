@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 775" width="920" height="775" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Carry generator: two-level NAND-NAND logic</title><desc>Each sum-of-products carry equation mapped to an inverter and NAND gates as drawn in the schematic.</desc>
+<rect x="1" y="1" width="918" height="773" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="32" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">Carry generator: two-level NAND-NAND logic</text>
+<rect x="25" y="56" width="415" height="136" rx="6" fill="#faf9f6" fill-opacity="1" stroke="#d7d5ce" stroke-width="1.5"/>
+<text x="40" y="78" fill="#eb6834" font-size="16" text-anchor="start" font-weight="bold">C1</text>
+<path d="M135 82L167 97.0L135 112Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="171" cy="97.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="121,97.0 135,97.0" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="115" y="101.0" fill="#1a1a1a" font-size="12" text-anchor="end">G0</text>
+<polyline points="175,97.0 234.0,97.0 234.0,117.66666666666667 305,117.66666666666667" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M135 130H173.0A20.0 20.0 0 0 1 173.0 170H135Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="197" cy="150.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="121,143.33333333333334 135,143.33333333333334" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="121,156.66666666666666 135,156.66666666666666" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="115" y="154.0" fill="#1a1a1a" font-size="12" text-anchor="end">P0 Cin</text>
+<text x="159" y="154.0" fill="#55534e" font-size="10.5" text-anchor="middle">NAND2</text>
+<polyline points="201,150.0 234.0,150.0 234.0,134.33333333333334 305,134.33333333333334" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M305 101.0H352.0A25.0 25.0 0 0 1 352.0 151.0H305Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="381" cy="126.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="335" y="130.0" fill="#55534e" font-size="11" text-anchor="middle">NAND2</text>
+<polyline points="385,126.0 417,126.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="410,121.0 410,131.0 419,126.0" fill="#eb6834"/>
+<text x="402" y="118.0" fill="#eb6834" font-size="12" text-anchor="middle" font-weight="bold">C1</text>
+<rect x="25" y="212" width="415" height="203" rx="6" fill="#faf9f6" fill-opacity="1" stroke="#d7d5ce" stroke-width="1.5"/>
+<text x="40" y="234" fill="#eb6834" font-size="16" text-anchor="start" font-weight="bold">C2</text>
+<path d="M135 238L167 253.0L135 268Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="171" cy="253.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="121,253.0 135,253.0" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="115" y="257.0" fill="#1a1a1a" font-size="12" text-anchor="end">G1</text>
+<polyline points="175,253.0 240.0,253.0 240.0,300.0 305,300.0" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M135 286H173.0A20.0 20.0 0 0 1 173.0 326H135Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="197" cy="306.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="121,299.3333333333333 135,299.3333333333333" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="121,312.6666666666667 135,312.6666666666667" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="115" y="310.0" fill="#1a1a1a" font-size="12" text-anchor="end">P1 G0</text>
+<text x="159" y="310.0" fill="#55534e" font-size="10.5" text-anchor="middle">NAND2</text>
+<polyline points="201,306.0 228.0,306.0 228.0,315.5 305,315.5" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M135 344H168.5A24.5 24.5 0 0 1 168.5 393H135Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="197" cy="368.5" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="121,356.25 135,356.25" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="121,368.5 135,368.5" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="121,380.75 135,380.75" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="115" y="372.5" fill="#1a1a1a" font-size="12" text-anchor="end">P1 P0 Cin</text>
+<text x="159" y="372.5" fill="#55534e" font-size="10.5" text-anchor="middle">NAND3</text>
+<polyline points="201,368.5 240.0,368.5 240.0,331.0 305,331.0" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M305 284.5H346.0A31.0 31.0 0 0 1 346.0 346.5H305Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="381" cy="315.5" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="335" y="319.5" fill="#55534e" font-size="11" text-anchor="middle">NAND3</text>
+<polyline points="385,315.5 417,315.5" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="410,310.5 410,320.5 419,315.5" fill="#eb6834"/>
+<text x="402" y="307.5" fill="#eb6834" font-size="12" text-anchor="middle" font-weight="bold">C2</text>
+<rect x="475" y="56" width="415" height="279" rx="6" fill="#faf9f6" fill-opacity="1" stroke="#d7d5ce" stroke-width="1.5"/>
+<text x="490" y="78" fill="#eb6834" font-size="16" text-anchor="start" font-weight="bold">C3</text>
+<path d="M585 82L617 97.0L585 112Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="621" cy="97.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,97.0 585,97.0" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="101.0" fill="#1a1a1a" font-size="12" text-anchor="end">G2</text>
+<polyline points="625,97.0 696.0,97.0 696.0,175.3 755,175.3" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 130H623.0A20.0 20.0 0 0 1 623.0 170H585Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="647" cy="150.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,143.33333333333334 585,143.33333333333334" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,156.66666666666666 585,156.66666666666666" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="154.0" fill="#1a1a1a" font-size="12" text-anchor="end">P2 G1</text>
+<text x="609" y="154.0" fill="#55534e" font-size="10.5" text-anchor="middle">NAND2</text>
+<polyline points="651,150.0 684.0,150.0 684.0,190.1 755,190.1" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 188H618.5A24.5 24.5 0 0 1 618.5 237H585Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="647" cy="212.5" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,200.25 585,200.25" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,212.5 585,212.5" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,224.75 585,224.75" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="216.5" fill="#1a1a1a" font-size="12" text-anchor="end">P2 P1 G0</text>
+<text x="609" y="216.5" fill="#55534e" font-size="10.5" text-anchor="middle">NAND3</text>
+<polyline points="651,212.5 684.0,212.5 684.0,204.9 755,204.9" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 255H614.0A29.0 29.0 0 0 1 614.0 313H585Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="647" cy="284.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,266.6 585,266.6" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,278.2 585,278.2" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,289.8 585,289.8" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,301.4 585,301.4" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="288.0" fill="#1a1a1a" font-size="11" text-anchor="end">P2 P1 P0 Cin</text>
+<text x="609" y="288.0" fill="#55534e" font-size="10.5" text-anchor="middle">NAND4</text>
+<polyline points="651,284.0 696.0,284.0 696.0,219.7 755,219.7" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M755 160.5H790.0A37.0 37.0 0 0 1 790.0 234.5H755Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="831" cy="197.5" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="785" y="201.5" fill="#55534e" font-size="11" text-anchor="middle">NAND4</text>
+<polyline points="835,197.5 867,197.5" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="860,192.5 860,202.5 869,197.5" fill="#eb6834"/>
+<text x="852" y="189.5" fill="#eb6834" font-size="12" text-anchor="middle" font-weight="bold">C3</text>
+<rect x="475" y="386" width="415" height="364" rx="6" fill="#faf9f6" fill-opacity="1" stroke="#d7d5ce" stroke-width="1.5"/>
+<text x="490" y="408" fill="#eb6834" font-size="16" text-anchor="start" font-weight="bold">C4</text>
+<path d="M585 412L617 427.0L585 442Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="621" cy="427.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,427.0 585,427.0" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="431.0" fill="#1a1a1a" font-size="12" text-anchor="end">G3</text>
+<polyline points="625,427.0 702.0,427.0 702.0,541.3333333333334 755,541.3333333333334" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 460H623.0A20.0 20.0 0 0 1 623.0 500H585Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="647" cy="480.0" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,473.3333333333333 585,473.3333333333333" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,486.6666666666667 585,486.6666666666667" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="484.0" fill="#1a1a1a" font-size="12" text-anchor="end">P3 G2</text>
+<text x="609" y="484.0" fill="#55534e" font-size="10.5" text-anchor="middle">NAND2</text>
+<polyline points="651,480.0 690.0,480.0 690.0,555.6666666666666 755,555.6666666666666" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 518H618.5A24.5 24.5 0 0 1 618.5 567H585Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="647" cy="542.5" r="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="571,530.25 585,530.25" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,542.5 585,542.5" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,554.75 585,554.75" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="546.5" fill="#1a1a1a" font-size="12" text-anchor="end">P3 P2 G1</text>
+<text x="609" y="546.5" fill="#55534e" font-size="10.5" text-anchor="middle">NAND3</text>
+<polyline points="651,542.5 678.0,542.5 678.0,570.0 755,570.0" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 585H614.0A29.0 29.0 0 0 1 614.0 643H585Z" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<circle cx="647" cy="614.0" r="4" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<polyline points="571,596.6 585,596.6" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,608.2 585,608.2" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,619.8 585,619.8" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,631.4 585,631.4" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="618.0" fill="#1a1a1a" font-size="11" text-anchor="end">P3 P2 P1 G0</text>
+<text x="609" y="618.0" fill="#55534e" font-size="10.5" text-anchor="middle">NAND4</text>
+<polyline points="651,614.0 690.0,614.0 690.0,584.3333333333334 755,584.3333333333334" fill="none" stroke="#eb6834" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M585 661H609.5A33.5 33.5 0 0 1 609.5 728H585Z" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<circle cx="647" cy="694.5" r="4" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<polyline points="571,672.1666666666666 585,672.1666666666666" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,683.3333333333334 585,683.3333333333334" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,694.5 585,694.5" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,705.6666666666666 585,705.6666666666666" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="571,716.8333333333334 585,716.8333333333334" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<text x="565" y="698.5" fill="#1a1a1a" font-size="9.5" text-anchor="end">P3 P2 P1 P0 Cin</text>
+<text x="609" y="698.5" fill="#55534e" font-size="10.5" text-anchor="middle">NAND5</text>
+<polyline points="651,694.5 702.0,694.5 702.0,598.6666666666666 755,598.6666666666666" fill="none" stroke="#eb6834" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M755 527.0H784.0A43.0 43.0 0 0 1 784.0 613.0H755Z" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<circle cx="831" cy="570.0" r="4" fill="#ffffff" stroke="#eb6834" stroke-width="2"/>
+<text x="785" y="574.0" fill="#55534e" font-size="11" text-anchor="middle">NAND5</text>
+<polyline points="835,570.0 867,570.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="860,565.0 860,575.0 869,570.0" fill="#eb6834"/>
+<text x="852" y="562.0" fill="#eb6834" font-size="12" text-anchor="middle" font-weight="bold">C4</text>
+<text x="40" y="470" fill="#1a1a1a" font-size="14" text-anchor="start" font-weight="bold">How to read it</text>
+<text x="40" y="496" fill="#55534e" font-size="13" text-anchor="start">Each gate output is active low after the first level.</text>
+<text x="40" y="518" fill="#55534e" font-size="13" text-anchor="start">The final NAND restores the OR of all product terms:</text>
+<text x="40" y="540" fill="#55534e" font-size="13" text-anchor="start">     NAND( NOT G, NAND(P, C) ) = G + P C</text>
+<text x="40" y="562" fill="#55534e" font-size="13" text-anchor="start"></text>
+<text x="40" y="584" fill="#55534e" font-size="13" text-anchor="start">Orange gates lie on the measured carry path:</text>
+<text x="40" y="606" fill="#55534e" font-size="13" text-anchor="start">     block 0 uses the NAND4 (G0 term)</text>
+<text x="40" y="628" fill="#55534e" font-size="13" text-anchor="start">     blocks 1 to 3 use the NAND5 (Cin term)</text>
+<text x="40" y="650" fill="#55534e" font-size="13" text-anchor="start"></text>
+<text x="40" y="672" fill="#55534e" font-size="13" text-anchor="start">18 cells per generator:</text>
+<text x="40" y="694" fill="#55534e" font-size="13" text-anchor="start">     4 INV, 5 NAND2, 4 NAND3, 3 NAND4, 2 NAND5</text>
+</svg>

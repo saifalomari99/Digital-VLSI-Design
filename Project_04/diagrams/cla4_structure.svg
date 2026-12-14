@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>CLA4 internal structure</title><desc>Four PG cells feed the carry generator, and four XOR2 gates form the sums.</desc>
+<rect x="1" y="1" width="918" height="498" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="32" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">CLA4 internal structure</text>
+<rect x="110" y="90" width="120" height="56" rx="6" fill="#2a78d6" fill-opacity="0.08" stroke="#2a78d6" stroke-width="2"/>
+<text x="170" y="114" fill="#1a1a1a" font-size="15" text-anchor="middle" font-weight="bold">PG3</text>
+<text x="170" y="133" fill="#55534e" font-size="12" text-anchor="middle">XOR2 + AND2</text>
+<polyline points="145,68 145,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="140,81 150,81 145,90" fill="#1a1a1a"/>
+<polyline points="195,68 195,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="190,81 200,81 195,90" fill="#1a1a1a"/>
+<text x="145" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">A3</text>
+<text x="195" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">B3</text>
+<polyline points="140,146 140,218" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="135,211 145,211 140,220" fill="#2a78d6"/>
+<text x="132" y="182" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P3</text>
+<polyline points="200,146 200,218" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="195,211 205,211 200,220" fill="#1a1a1a"/>
+<text x="208" y="182" fill="#1a1a1a" font-size="13" text-anchor="start" font-weight="bold">G3</text>
+<rect x="120" y="380" width="100" height="44" rx="6" fill="#ffffff" fill-opacity="1" stroke="#1a1a1a" stroke-width="2"/>
+<text x="170" y="407" fill="#1a1a1a" font-size="14" text-anchor="middle" font-weight="bold">XOR2</text>
+<polyline points="170,424 170,454" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="165,447 175,447 170,456" fill="#1a1a1a"/>
+<text x="170" y="474" fill="#1a1a1a" font-size="14" text-anchor="middle">S3</text>
+<circle cx="140" cy="200" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<rect x="300" y="90" width="120" height="56" rx="6" fill="#2a78d6" fill-opacity="0.08" stroke="#2a78d6" stroke-width="2"/>
+<text x="360" y="114" fill="#1a1a1a" font-size="15" text-anchor="middle" font-weight="bold">PG2</text>
+<text x="360" y="133" fill="#55534e" font-size="12" text-anchor="middle">XOR2 + AND2</text>
+<polyline points="335,68 335,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="330,81 340,81 335,90" fill="#1a1a1a"/>
+<polyline points="385,68 385,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="380,81 390,81 385,90" fill="#1a1a1a"/>
+<text x="335" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">A2</text>
+<text x="385" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">B2</text>
+<polyline points="330,146 330,218" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="325,211 335,211 330,220" fill="#2a78d6"/>
+<text x="322" y="182" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P2</text>
+<polyline points="390,146 390,218" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="385,211 395,211 390,220" fill="#1a1a1a"/>
+<text x="398" y="182" fill="#1a1a1a" font-size="13" text-anchor="start" font-weight="bold">G2</text>
+<rect x="310" y="380" width="100" height="44" rx="6" fill="#ffffff" fill-opacity="1" stroke="#1a1a1a" stroke-width="2"/>
+<text x="360" y="407" fill="#1a1a1a" font-size="14" text-anchor="middle" font-weight="bold">XOR2</text>
+<polyline points="360,424 360,454" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="355,447 365,447 360,456" fill="#1a1a1a"/>
+<text x="360" y="474" fill="#1a1a1a" font-size="14" text-anchor="middle">S2</text>
+<circle cx="330" cy="200" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<rect x="490" y="90" width="120" height="56" rx="6" fill="#2a78d6" fill-opacity="0.08" stroke="#2a78d6" stroke-width="2"/>
+<text x="550" y="114" fill="#1a1a1a" font-size="15" text-anchor="middle" font-weight="bold">PG1</text>
+<text x="550" y="133" fill="#55534e" font-size="12" text-anchor="middle">XOR2 + AND2</text>
+<polyline points="525,68 525,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="520,81 530,81 525,90" fill="#1a1a1a"/>
+<polyline points="575,68 575,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="570,81 580,81 575,90" fill="#1a1a1a"/>
+<text x="525" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">A1</text>
+<text x="575" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">B1</text>
+<polyline points="520,146 520,218" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="515,211 525,211 520,220" fill="#2a78d6"/>
+<text x="512" y="182" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P1</text>
+<polyline points="580,146 580,218" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="575,211 585,211 580,220" fill="#1a1a1a"/>
+<text x="588" y="182" fill="#1a1a1a" font-size="13" text-anchor="start" font-weight="bold">G1</text>
+<rect x="500" y="380" width="100" height="44" rx="6" fill="#ffffff" fill-opacity="1" stroke="#1a1a1a" stroke-width="2"/>
+<text x="550" y="407" fill="#1a1a1a" font-size="14" text-anchor="middle" font-weight="bold">XOR2</text>
+<polyline points="550,424 550,454" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="545,447 555,447 550,456" fill="#1a1a1a"/>
+<text x="550" y="474" fill="#1a1a1a" font-size="14" text-anchor="middle">S1</text>
+<circle cx="520" cy="200" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<rect x="680" y="90" width="120" height="56" rx="6" fill="#2a78d6" fill-opacity="0.08" stroke="#2a78d6" stroke-width="2"/>
+<text x="740" y="114" fill="#1a1a1a" font-size="15" text-anchor="middle" font-weight="bold">PG0</text>
+<text x="740" y="133" fill="#55534e" font-size="12" text-anchor="middle">XOR2 + AND2</text>
+<polyline points="715,68 715,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,81 720,81 715,90" fill="#1a1a1a"/>
+<polyline points="765,68 765,88" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="760,81 770,81 765,90" fill="#1a1a1a"/>
+<text x="715" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">A0</text>
+<text x="765" y="62" fill="#1a1a1a" font-size="14" text-anchor="middle">B0</text>
+<polyline points="710,146 710,218" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="705,211 715,211 710,220" fill="#2a78d6"/>
+<text x="702" y="182" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P0</text>
+<polyline points="770,146 770,218" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="765,211 775,211 770,220" fill="#1a1a1a"/>
+<text x="778" y="182" fill="#1a1a1a" font-size="13" text-anchor="start" font-weight="bold">G0</text>
+<rect x="690" y="380" width="100" height="44" rx="6" fill="#ffffff" fill-opacity="1" stroke="#1a1a1a" stroke-width="2"/>
+<text x="740" y="407" fill="#1a1a1a" font-size="14" text-anchor="middle" font-weight="bold">XOR2</text>
+<polyline points="740,424 740,454" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="735,447 745,447 740,456" fill="#1a1a1a"/>
+<text x="740" y="474" fill="#1a1a1a" font-size="14" text-anchor="middle">S0</text>
+<circle cx="710" cy="200" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<rect x="90" y="220" width="730" height="70" rx="6" fill="#eb6834" fill-opacity="0.07" stroke="#eb6834" stroke-width="2"/>
+<text x="455" y="250" fill="#1a1a1a" font-size="16" text-anchor="middle" font-weight="bold">Carry generator (Carry_Logic4)</text>
+<text x="455" y="272" fill="#55534e" font-size="12.5" text-anchor="middle">INV + NAND2, NAND3, NAND4, NAND5 in two logic levels</text>
+<polyline points="140,290 140,378" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="135,371 145,371 140,380" fill="#2a78d6"/>
+<text x="132" y="342" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P3</text>
+<polyline points="200,290 200,378" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="195,371 205,371 200,380" fill="#eb6834"/>
+<text x="208" y="342" fill="#eb6834" font-size="13" text-anchor="start" font-weight="bold">C3</text>
+<polyline points="330,290 330,378" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="325,371 335,371 330,380" fill="#2a78d6"/>
+<text x="322" y="342" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P2</text>
+<polyline points="390,290 390,378" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="385,371 395,371 390,380" fill="#eb6834"/>
+<text x="398" y="342" fill="#eb6834" font-size="13" text-anchor="start" font-weight="bold">C2</text>
+<polyline points="520,290 520,378" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="515,371 525,371 520,380" fill="#2a78d6"/>
+<text x="512" y="342" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P1</text>
+<polyline points="580,290 580,378" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="575,371 585,371 580,380" fill="#eb6834"/>
+<text x="588" y="342" fill="#eb6834" font-size="13" text-anchor="start" font-weight="bold">C1</text>
+<polyline points="710,290 710,378" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="705,371 715,371 710,380" fill="#2a78d6"/>
+<text x="702" y="342" fill="#2a78d6" font-size="13" text-anchor="end" font-weight="bold">P0</text>
+<polyline points="890,255 822,255" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="829,250 829,260 820,255" fill="#eb6834"/>
+<text x="868" y="245" fill="#eb6834" font-size="14" text-anchor="middle" font-weight="bold">Cin</text>
+<polyline points="850,255 850,320 770,320 770,378" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="765,371 775,371 770,380" fill="#eb6834"/>
+<circle cx="850" cy="255" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="2"/>
+<text x="778" y="342" fill="#eb6834" font-size="13" text-anchor="start" font-weight="bold">Cin</text>
+<polyline points="90,255 34,255" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="41,250 41,260 32,255" fill="#eb6834"/>
+<text x="58" y="245" fill="#eb6834" font-size="13" text-anchor="middle" font-weight="bold">Cout (C4)</text>
+<text x="460" y="492" fill="#55534e" font-size="12" text-anchor="middle">P nets are drawn through the generator box for clarity: each P drives both the generator and its sum XOR2.</text>
+</svg>

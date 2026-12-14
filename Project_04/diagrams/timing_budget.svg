@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Delay against the timing targets, 11.22 fF on every output</title><desc>Bar chart comparing delay with 200 ps and 333 ps limits.</desc>
+<rect x="1" y="1" width="918" height="298" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="32" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">Delay against the timing targets, 11.22 fF on every output</text>
+<polyline points="210.0,62 210.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="210.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">0</text>
+<polyline points="305.0,62 305.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="305.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">50</text>
+<polyline points="400.0,62 400.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="400.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">100</text>
+<polyline points="495.0,62 495.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="495.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">150</text>
+<polyline points="590.0,62 590.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="590.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">200</text>
+<polyline points="685.0,62 685.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="685.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">250</text>
+<polyline points="780.0,62 780.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="780.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">300</text>
+<polyline points="875.0,62 875.0,222" fill="none" stroke="#dddbd4" stroke-width="1" stroke-linejoin="round"/>
+<text x="875.0" y="240" fill="#55534e" font-size="12" text-anchor="middle">350</text>
+<rect x="210.0" y="88" width="376.6" height="38" fill="#2a78d6"/>
+<text x="200" y="112" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">Cout</text>
+<text x="222.0" y="112" fill="#ffffff" font-size="13" text-anchor="start" font-weight="bold">198.2 ps, Calculator measurement</text>
+<rect x="210.0" y="150" width="395.0" height="38" fill="#eb6834"/>
+<text x="200" y="174" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">S15 (latest sum)</text>
+<text x="222.0" y="174" fill="#ffffff" font-size="13" text-anchor="start" font-weight="bold">about 208 ps, read from plot</text>
+<polyline points="590.0,56 590.0,222" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="590.0" y="50" fill="#1a1a1a" font-size="12" text-anchor="middle" font-weight="bold">200 ps, 5 GHz stretch</text>
+<polyline points="842.6999999999999,56 842.6999999999999,222" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="842.6999999999999" y="50" fill="#1a1a1a" font-size="12" text-anchor="middle" font-weight="bold">333 ps, 3 GHz required</text>
+<text x="542.5" y="262" fill="#55534e" font-size="13" text-anchor="middle">50% to 50% delay (ps)</text>
+<text x="460" y="285" fill="#55534e" font-size="12" text-anchor="middle">The S15 bar shows its slower edge: about 207 ps falling and 208 ps rising.</text>
+</svg>

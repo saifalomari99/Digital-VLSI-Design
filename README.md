@@ -18,6 +18,8 @@ Each project directory contains its own detailed README with the design setup, s
 - Ring oscillator design
 - Flip-flop design and data-driven clock gating
 - Hold-time characterization and average power measurement
+- Carry-lookahead adder architecture and hierarchical integration
+- Critical path analysis and output load characterization
 - Physical layout, DRC, and LVS
 - Circuit performance analysis
 
@@ -91,6 +93,25 @@ Transistor-level design of a conventional transmission-gate flip-flop (TGFF) and
 
 The work is schematic-level, with no layout or parasitic extraction; the project README explains why the power saving weakens the hold behavior.
 
+### [Project 04: 16-Bit Block-Ripple Carry-Lookahead Adder Design in ASAP7 FinFET](Project_04/README.md)
+
+Transistor-level design of a 16-bit CMOS adder in ASAP7 FinFET technology at 0.7 V, from individually sized logic gates to the complete hierarchy. In this project I:
+
+- Sized static CMOS gates by fin count to match a balanced 3-fin NMOS, 4-fin PMOS reference inverter
+- Built a 4-bit carry-lookahead block with two-level NAND carry logic and reused it four times
+- Extracted the inverter input capacitance to model a load of 32 inverters on each of the 17 outputs
+- Simulated a full 16-bit carry propagation with light and heavy output loads
+- Compared the arrival time of every output to find the one that limits the adder
+
+**Main result.** For the transition 0xFFFF + 0x0000 to 0xFFFF + 0x0001:
+
+| Output | Load | Delay | 333 ps requirement (3 GHz) | 200 ps stretch target (5 GHz) |
+|---|---|---|---|---|
+| Cout | 11.22 fF | 198.2 ps | Met | Met |
+| S15, latest sum bit | 11.22 fF | About 208 ps, read from the waveform | Met | Missed by about 8 ps |
+
+The work is schematic-level at the TT corner, with no layout or power measurement; the project README traces the delay to the carry crossing between blocks.
+
 ## Project Screenshots
 
 ![Family of DC voltage transfer curves for PMOS fin counts of 1 through 6](Project_01/images/dc-analysis/DC_Simulation.png)
@@ -120,3 +141,11 @@ The work is schematic-level, with no layout or parasitic extraction; the project
 ![Internal gated clock with one pulse for each change of the data input](Project_03/images/clock-gated-design/tgff_cg_transient_clk_g.png)
 
 *Project 03: internal gated clock of the clock-gated flip-flop. Only four of eight external clock pulses reach the storage element, one per data change.*
+
+![Top-level schematic of the 16-bit adder with four 4-bit carry-lookahead blocks](Project_04/images/cla16/cla16_schematic.png)
+
+*Project 04: 16-bit adder schematic in ASAP7. Four identical 4-bit carry-lookahead blocks are connected through their carries, from right to left.*
+
+![Arrival time of each adder output at two output loads](Project_04/diagrams/output_arrival_times.svg)
+
+*Project 04: arrival time of every adder output during a full carry propagation. The delay grows in steps as the carry crosses each block.*

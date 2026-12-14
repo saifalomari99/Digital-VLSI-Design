@@ -2,19 +2,21 @@
 
 Author: Saif Alomari
 
-A collection of transistor-level CMOS design, simulation, and optimization projects. The work began in Fall 2026 and explores how circuit behavior, timing, transistor sizing, and performance respond to design decisions, using industry-standard electronic design automation tools and a 7 nm FinFET predictive process.
+A collection of transistor-level CMOS design, simulation, and optimization projects. The work began in Fall 2026 and explores how circuit behavior, timing, transistor sizing, and performance respond to design decisions, using industry-standard electronic design automation tools, a 7 nm FinFET predictive process, and the SkyWater 130 nm process.
 
 Each project directory contains its own detailed README with the design setup, simulation parameters, measured results, and the full set of simulation screenshots.
 
 ## Technical Areas
 
 - CMOS digital circuit design
-- FinFET transistor sizing
+- FinFET and planar transistor sizing
+- Standard cell design and cell reuse
 - DC and transient circuit simulation
 - Process corner analysis (TT, SS, FF)
 - Propagation delay and timing optimization
 - Capacitive loading
 - Ring oscillator design
+- Physical layout, DRC, and LVS
 - Circuit performance analysis
 
 ## Tools and Technologies
@@ -24,8 +26,9 @@ Each project directory contains its own detailed README with the design setup, s
 | Schematic capture | Cadence Virtuoso |
 | Simulation control | Cadence ADE Explorer |
 | Waveform measurement | Cadence ViVA Calculator |
-| Circuit simulator | HSPICE |
-| Process models | ASAP7 7 nm predictive technology models |
+| Circuit simulator | HSPICE, Spectre APS |
+| Physical verification | Cadence PVS |
+| Process models | ASAP7 7 nm predictive technology models, SkyWater 130 nm PDK |
 | Device types | CMOS and FinFET circuit design |
 
 ## Projects
@@ -49,6 +52,24 @@ Transistor-level design and characterization of a static CMOS inverter in ASAP7 
 
 The ring oscillator and propagation delay measurements are still in progress; the project README states exactly what has and has not been verified.
 
+### [Project 02: CMOS Standard Cell Design, Sizing, and Layout in SkyWater 130 nm](Project_02/README.md)
+
+Transistor-level design of a static CMOS cell set at a 1.8 V supply, from inverter sizing through logic verification to a DRC-clean inverter layout. In this project I:
+
+- Characterized inverter rise and fall times across PMOS widths and interpolated the balanced sizing
+- Derived NAND2 and NOR2 transistor widths from the reference inverter using equal effective resistance
+- Built AND2, XOR2, and a 2:1 multiplexer by reusing the NAND2 and inverter cells
+- Verified every input combination of all five logic cells in transient simulation
+- Drew the inverter layout and resolved well, tap, and metal violations through six DRC runs
+
+**Main result.** With a 500 nm NMOS, 150 nm channel length, and no external load, the balanced inverter was:
+
+| NMOS width | PMOS width | Rise time | Fall time | Difference | DRC |
+|---|---|---|---|---|---|
+| 500 nm | 3838 nm | 25.48 ps | 25.38 ps | 0.10 ps | 0 violations in 279 checks |
+
+Layout versus schematic comparison did not pass because no schematic devices reached the comparison, and the multiplexer layout was not completed; the project README documents both.
+
 ## Project Screenshots
 
 ![Family of DC voltage transfer curves for PMOS fin counts of 1 through 6](Project_01/images/dc-analysis/DC_Simulation.png)
@@ -62,3 +83,11 @@ The ring oscillator and propagation delay measurements are still in progress; th
 ![Seven-stage ring oscillator schematic built from the inverter symbol](Project_01/images/ring-oscillator/Schematic.png)
 
 *Seven-stage ring oscillator assembled from the inverter symbol, with the output of the last stage fed back to the first. The first transient run held at 0.7 V; startup investigation is ongoing.*
+
+![Inverter rise and fall time versus PMOS width, converging at 3838 nm](Project_02/diagrams/rise_fall_time_vs_pmos_width.svg)
+
+*Project 02: measured 10% to 90% rise and fall times of the SkyWater 130 nm inverter as the PMOS is widened against a fixed 500 nm NMOS. The two meet close to 3838 nm.*
+
+![Final DRC-clean inverter layout with VDD and GND rails and a tapped N-well](Project_02/images/physical-verification/inverter_layout_final.png)
+
+*Project 02: final inverter layout in SkyWater 130 nm after six design rule checking runs.*

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 372" width="920" height="372" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>MUX2 verification: stimulus and expected output</title><desc>Ideal logic levels, not simulator output.</desc>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#eb6834"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="1" y="1" width="918" height="370" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460.0" y="34" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">MUX2 verification: stimulus and expected output</text>
+<polyline points="150,62 150,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="150" y="326" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<polyline points="240,62 240,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="240" y="326" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<polyline points="330,62 330,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="330" y="326" fill="#55534e" font-size="13" text-anchor="middle">2</text>
+<polyline points="420,62 420,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="420" y="326" fill="#55534e" font-size="13" text-anchor="middle">3</text>
+<polyline points="510,62 510,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="510" y="326" fill="#55534e" font-size="13" text-anchor="middle">4</text>
+<polyline points="600,62 600,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="600" y="326" fill="#55534e" font-size="13" text-anchor="middle">5</text>
+<polyline points="690,62 690,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="690" y="326" fill="#55534e" font-size="13" text-anchor="middle">6</text>
+<polyline points="780,62 780,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="780" y="326" fill="#55534e" font-size="13" text-anchor="middle">7</text>
+<polyline points="870,62 870,306" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="870" y="326" fill="#55534e" font-size="13" text-anchor="middle">8</text>
+<text x="134" y="93" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">IN0</text>
+<polyline points="150,72 237,72 243,72 327,72 333,72 417,72 423,72 507,72 513,102 597,102 603,102 687,102 693,102 777,102 783,102 870,102" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="195.0" y="93" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="285.0" y="93" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="375.0" y="93" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="465.0" y="93" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="555.0" y="95" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="645.0" y="95" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="735.0" y="95" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="825.0" y="95" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="134" y="147" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">IN1</text>
+<polyline points="150,126 237,126 243,126 327,126 333,156 417,156 423,156 507,156 513,126 597,126 603,126 687,126 693,156 777,156 783,156 870,156" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="195.0" y="147" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="285.0" y="147" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="375.0" y="149" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="465.0" y="149" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="555.0" y="147" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="645.0" y="147" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="735.0" y="149" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="825.0" y="149" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="134" y="201" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">SEL</text>
+<polyline points="150,180 237,180 243,210 327,210 333,180 417,180 423,210 507,210 513,180 597,180 603,210 687,210 693,180 777,180 783,210 870,210" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="195.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="285.0" y="203" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="375.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="465.0" y="203" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="555.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="645.0" y="203" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="735.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="825.0" y="203" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="134" y="255" fill="#2a78d6" font-size="15" text-anchor="end" font-weight="bold">OUT</text>
+<polyline points="150,234 237,234 243,234 327,234 333,264 417,264 423,234 507,234 513,234 597,234 603,264 687,264 693,264 777,264 783,264 870,264" fill="none" stroke="#2a78d6" stroke-width="2.8"/>
+<text x="195.0" y="255" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="285.0" y="255" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="375.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="465.0" y="255" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="555.0" y="255" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="645.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="735.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="825.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="510.0" y="346" fill="#55534e" font-size="13" text-anchor="middle">time (ns)</text>
+<text x="460.0" y="364" fill="#55534e" font-size="12" text-anchor="middle">Ideal logic levels, not simulator output.</text>
+</svg>

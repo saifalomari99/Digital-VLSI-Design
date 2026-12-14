@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="840" height="480" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Two-input gate verification: stimulus and expected outputs</title><desc>Ideal logic levels, not simulator output.</desc>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#eb6834"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="1" y="1" width="838" height="478" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="420.0" y="34" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">Two-input gate verification: stimulus and expected outputs</text>
+<polyline points="150,62 150,414" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="150" y="434" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<polyline points="310,62 310,414" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="310" y="434" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<polyline points="470,62 470,414" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="470" y="434" fill="#55534e" font-size="13" text-anchor="middle">2</text>
+<polyline points="630,62 630,414" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="630" y="434" fill="#55534e" font-size="13" text-anchor="middle">3</text>
+<polyline points="790,62 790,414" fill="none" stroke="#d7d5ce" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="790" y="434" fill="#55534e" font-size="13" text-anchor="middle">4</text>
+<text x="134" y="93" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">A</text>
+<polyline points="150,72 307,72 313,72 467,72 473,102 627,102 633,102 790,102" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="230.0" y="93" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="390.0" y="93" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="550.0" y="95" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="710.0" y="95" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="134" y="147" fill="#1a1a1a" font-size="15" text-anchor="end" font-weight="bold">B</text>
+<polyline points="150,126 307,126 313,156 467,156 473,126 627,126 633,156 790,156" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="230.0" y="147" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="390.0" y="149" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="550.0" y="147" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="710.0" y="149" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="134" y="201" fill="#2a78d6" font-size="15" text-anchor="end" font-weight="bold">NAND2</text>
+<polyline points="150,210 307,210 313,180 467,180 473,180 627,180 633,180 790,180" fill="none" stroke="#2a78d6" stroke-width="2.8"/>
+<text x="230.0" y="203" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="390.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="550.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="710.0" y="201" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="134" y="255" fill="#2a78d6" font-size="15" text-anchor="end" font-weight="bold">NOR2</text>
+<polyline points="150,264 307,264 313,264 467,264 473,264 627,264 633,234 790,234" fill="none" stroke="#2a78d6" stroke-width="2.8"/>
+<text x="230.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="390.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="550.0" y="257" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="710.0" y="255" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="134" y="309" fill="#eb6834" font-size="15" text-anchor="end" font-weight="bold">AND2</text>
+<polyline points="150,288 307,288 313,318 467,318 473,318 627,318 633,318 790,318" fill="none" stroke="#eb6834" stroke-width="2.8"/>
+<text x="230.0" y="309" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="390.0" y="311" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="550.0" y="311" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="710.0" y="311" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="134" y="363" fill="#eb6834" font-size="15" text-anchor="end" font-weight="bold">XOR2</text>
+<polyline points="150,372 307,372 313,342 467,342 473,342 627,342 633,372 790,372" fill="none" stroke="#eb6834" stroke-width="2.8"/>
+<text x="230.0" y="365" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="390.0" y="363" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="550.0" y="363" fill="#55534e" font-size="13" text-anchor="middle">1</text>
+<text x="710.0" y="365" fill="#55534e" font-size="13" text-anchor="middle">0</text>
+<text x="470.0" y="454" fill="#55534e" font-size="13" text-anchor="middle">time (ns)</text>
+<text x="420.0" y="472" fill="#55534e" font-size="12" text-anchor="middle">Ideal logic levels, not simulator output.</text>
+</svg>

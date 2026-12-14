@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Inverter charging and discharging paths</title><desc>Switch-level RC model of the inverter output transitions</desc>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#eb6834"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460" y="34" fill="#1a1a1a" font-size="19" text-anchor="middle" font-weight="bold">Switch-level RC model of the inverter output node</text>
+<text x="230" y="70" fill="#2a78d6" font-size="16" text-anchor="middle" font-weight="bold">Output rising: IN = 0</text>
+<polyline points="212,108 248,108" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<polyline points="230,108 230,108" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<text x="230" y="100" fill="#1a1a1a" font-size="13" text-anchor="middle">VDD</text>
+<polyline points="230,108 230,130.0 239,135.5 221,146.5 239,157.5 221,168.5 239,179.5 221,190.5 230,196.0 230,218" fill="none" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="208" y="168" fill="#2a78d6" font-size="15" text-anchor="end">R<tspan baseline-shift="sub" font-size="11">p</tspan> ∝ 1 / W<tspan baseline-shift="sub" font-size="11">p</tspan></text>
+<polyline points="230,218 230,252" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="230,252 212,288" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="230,292 230,328" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="230" cy="252" r="3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="230" cy="292" r="3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="200" y="278" fill="#55534e" font-size="14" text-anchor="end">NMOS off</text>
+<polyline points="230,328 230,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="216,338 244,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="221,343 239,343" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="226,348 234,348" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="230" cy="218" r="4" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="230,218 380,218" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<text x="388" y="223" fill="#1a1a1a" font-size="15" text-anchor="start" font-weight="bold">OUT</text>
+<circle cx="335" cy="218" r="4" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="335,218 335,268.0" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="320,268.0 350,268.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<polyline points="320,278.0 350,278.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<polyline points="335,278.0 335,328" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="335,328 335,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="321,338 349,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="326,343 344,343" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="331,348 339,348" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<text x="358" y="278" fill="#1a1a1a" font-size="15" text-anchor="start">C<tspan baseline-shift="sub" font-size="11">out</tspan></text>
+<polyline points="258,128 258,200 312,200 312,250" fill="none" stroke="#2a78d6" stroke-width="3" marker-end="url(#b)"/>
+<text x="268" y="150" fill="#2a78d6" font-size="13" text-anchor="start">charge</text>
+<text x="690" y="70" fill="#eb6834" font-size="16" text-anchor="middle" font-weight="bold">Output falling: IN = 1</text>
+<polyline points="672,108 708,108" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<polyline points="690,108 690,108" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<text x="690" y="100" fill="#1a1a1a" font-size="13" text-anchor="middle">VDD</text>
+<polyline points="690,108 690,142" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="690,142 672,178" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="690,182 690,218" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="690" cy="142" r="3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="690" cy="182" r="3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="660" y="168" fill="#55534e" font-size="14" text-anchor="end">PMOS off</text>
+<polyline points="690,218 690,240.0 699,245.5 681,256.5 699,267.5 681,278.5 699,289.5 681,300.5 690,306.0 690,328" fill="none" stroke="#eb6834" stroke-width="2.5"/>
+<text x="668" y="278" fill="#eb6834" font-size="15" text-anchor="end">R<tspan baseline-shift="sub" font-size="11">n</tspan> ∝ 1 / W<tspan baseline-shift="sub" font-size="11">n</tspan></text>
+<polyline points="690,328 690,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="676,338 704,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="681,343 699,343" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="686,348 694,348" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="690" cy="218" r="4" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="690,218 840,218" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<text x="848" y="223" fill="#1a1a1a" font-size="15" text-anchor="start" font-weight="bold">OUT</text>
+<circle cx="795" cy="218" r="4" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="795,218 795,268.0" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="780,268.0 810,268.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<polyline points="780,278.0 810,278.0" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<polyline points="795,278.0 795,328" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="795,328 795,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="781,338 809,338" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="786,343 804,343" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<polyline points="791,348 799,348" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<text x="818" y="278" fill="#1a1a1a" font-size="15" text-anchor="start">C<tspan baseline-shift="sub" font-size="11">out</tspan></text>
+<polyline points="772,250 772,238 718,238 718,310" fill="none" stroke="#eb6834" stroke-width="3" marker-end="url(#o)"/>
+<text x="726" y="310" fill="#eb6834" font-size="13" text-anchor="start">discharge</text>
+<polyline points="460,62 460,365" fill="none" stroke="#d7d5ce" stroke-width="2"/>
+<text x="460" y="390" fill="#55534e" font-size="14" text-anchor="middle">No explicit load is placed in the testbench, so C<tspan baseline-shift="sub" font-size="11">out</tspan> is the parasitic capacitance of the two transistors.</text>
+<text x="460" y="414" fill="#55534e" font-size="14" text-anchor="middle">It grows with W<tspan baseline-shift="sub" font-size="11">p</tspan>: widening the PMOS lowers R<tspan baseline-shift="sub" font-size="11">p</tspan> but also slows the discharge through R<tspan baseline-shift="sub" font-size="11">n</tspan>. Conceptual illustration.</text>
+</svg>

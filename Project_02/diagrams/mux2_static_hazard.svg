@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>MUX2 static-1 hazard</title><desc>Gate delays cause a temporary low pulse when SEL falls with both inputs high</desc>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#eb6834"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="1" y="1" width="898" height="468" rx="10" fill="#ffffff" stroke="#d7d5ce" stroke-width="2"/>
+<text x="450" y="34" fill="#1a1a1a" font-size="18" text-anchor="middle" font-weight="bold">Why the MUX2 output dips when SEL falls with IN0 = IN1 = 1</text>
+<rect x="440" y="66" width="90" height="300" fill="#f0efeb" stroke="none" stroke-width="2"/>
+<rect x="530" y="308" width="90" height="72" fill="#fdeee7" stroke="none" stroke-width="2"/>
+<text x="234" y="100" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">SEL</text>
+<polyline points="250,78 346,78 354,110 860,110" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="234" y="162" fill="#1a1a1a" font-size="14" text-anchor="end" font-weight="bold">SEL_N (inverter I3)</text>
+<polyline points="250,172 436,172 444,140 860,140" fill="none" stroke="#1a1a1a" stroke-width="2.8"/>
+<text x="234" y="224" fill="#2a78d6" font-size="14" text-anchor="end" font-weight="bold">I1 = NAND(SEL, IN1)</text>
+<polyline points="250,234 436,234 444,202 860,202" fill="none" stroke="#2a78d6" stroke-width="2.8"/>
+<text x="234" y="286" fill="#2a78d6" font-size="14" text-anchor="end" font-weight="bold">I0 = NAND(IN0, SEL_N)</text>
+<polyline points="250,264 526,264 534,296 860,296" fill="none" stroke="#2a78d6" stroke-width="2.8"/>
+<text x="234" y="348" fill="#eb6834" font-size="14" text-anchor="end" font-weight="bold">OUT = NAND(I0, I1)</text>
+<polyline points="250,326 526,326 534,358 616,358 624,326 860,326" fill="none" stroke="#eb6834" stroke-width="2.8"/>
+<text x="485.0" y="84" fill="#55534e" font-size="13" text-anchor="middle">I0 = I1 = 1</text>
+<text x="575.0" y="374" fill="#eb6834" font-size="13" text-anchor="middle" font-weight="bold">dip</text>
+<text x="450" y="412" fill="#1a1a1a" font-size="14" text-anchor="middle">I1 releases before I0 takes over, because SEL_N arrives one inverter delay later than SEL.</text>
+<text x="450" y="434" fill="#1a1a1a" font-size="14" text-anchor="middle">For that interval neither product term holds the output high.</text>
+<text x="450" y="457" fill="#55534e" font-size="12" text-anchor="middle">Conceptual illustration with equal unit delays; not to scale and not simulator output.</text>
+</svg>
